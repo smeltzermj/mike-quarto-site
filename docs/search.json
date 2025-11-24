@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "writing/index.html",
+    "href": "writing/index.html",
+    "title": "Writing",
+    "section": "",
+    "text": "A selection of essays, op-eds, and analysis. Create individual posts in this folder as .qmd files with front matter, for example:\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I work at the intersection of comparative politics and applied data analysis. My focus areas include democratic backsliding, hybrid regimes, and governance across Europe/Eurasia. I translate complex research into policy-relevant insights for governments, civil society, and the media.\n\nSelected highlights\n\nLead author and project manager for multi-country democracy assessments.\nPublications in outlets such as Foreign Policy and Just Security.\nManaged multimillion-dollar grants and expert networks across the region.\n\nFor a full record, see the CV → or Writing →."
+  },
+  {
+    "objectID": "projects/thesis/index.html",
+    "href": "projects/thesis/index.html",
+    "title": "Political Determinants of Intergovernmental Transfers in Russia",
+    "section": "",
+    "text": "Summary. Built a regional panel for 2011–2013 combining fiscal, electoral, protest, and demographic data to test whether non-economic factors influenced intergovernmental transfers. Found that protest frequency in a region was positively associated with increased federal transfers the following year, while prior electoral results and presidential visits were not significant.\nMethods. Data integration; OLS regression with controls; robustness checks. Planned replication in Python (pandas, statsmodels) as a public notebook.\nArtifacts. - Thesis PDF: Download\nNext steps. Add a reproducible notebook, one key figure, and a short technical note."
+  },
+  {
+    "objectID": "projects/dime/index.html",
+    "href": "projects/dime/index.html",
+    "title": "DIME Resilience Index (Work with Yuval Weber)",
+    "section": "",
+    "text": "Status: summary stub. We will add the public description and any permissible artifacts.\nProblem. Design a practical index to capture democratic resilience across countries and time.\nApproach. Literature scan for resilience constructs; indicator selection; normalization and weighting; sensitivity checks.\nOutput. Conceptual framework, prototype indicator set, and scoring logic. Public code and data links will be added if shareable."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Use the form below or email me at smeltzer.mj@gmail.com.\n\nYour email:   Your message:\n\n Send\n\n\nReplace the action URL with your Formspree endpoint when you set it up."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Short agenda: I study how political actors use institutions, budgets, and rhetoric to entrench power, and how civil society and international partners can counter those strategies."
+  },
+  {
+    "objectID": "research/index.html#selected-publications",
+    "href": "research/index.html#selected-publications",
+    "title": "Research",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nNations in Transit (lead and contributing author, multiple years)\nOp-eds and analysis in Foreign Policy, Just Security, and Persuasion\n\nFor essays and commentary, see Writing →."
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Invited Talks",
+    "section": "",
+    "text": "Link to recordings or slides when available."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Brief, outcome-focused summaries of current and past work. Each project page includes problem, approach, and results, with links to code or papers where available.\n\nDIME Resilience Index — measurement framework and indicators. (stub)\nOpen →\nPolitical Determinants of Intergovernmental Transfers in Russia — analysis of 2011–2013 regional data.\nOpen →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Europe/Eurasia, democratic governance, and applied analytics."
+  },
+  {
+    "objectID": "index.html#featured",
+    "href": "index.html#featured",
+    "title": "Home",
+    "section": "Featured",
+    "text": "Featured\n\n\n\nLatest Essay\n\n\n25 Years Ago, Russia Had Its Own Kimmel Moment.\n\n\nRead essays →\n\n\n\n\nFeatured Project\n\n\nPolitical Determinants of Intergovernmental Transfers in Russia (2011–2013).\n\n\nView project →\n\n\n\n\nCV\n\n\nSummary of research, publications, talks, and grants.\n\n\nOpen CV →"
+  },
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "CV",
+    "section": "",
+    "text": "Full CV (PDF): Download\nResume (DOCX/PDF): Download\n\nTip: when your CV file is in this folder, link to it here and the URL will stay stable."
+  }
+]

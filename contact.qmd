@@ -1,0 +1,17 @@
+---
+title: Contact
+---
+
+Use the form below or email me at <smeltzer.mj@gmail.com>.
+
+<form action="https://formspree.io/f/your-id" method="POST">
+  <label>Your email:<br>
+    <input type="email" name="email" required>
+  </label><br><br>
+  <label>Your message:<br>
+    <textarea name="message" rows="6" required></textarea>
+  </label><br><br>
+  <button type="submit">Send</button>
+</form>
+
+> Replace the `action` URL with your Formspree endpoint when you set it up.

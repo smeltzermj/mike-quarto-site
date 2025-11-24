@@ -1,0 +1,33 @@
+---
+title: Home
+page-layout: full
+---
+
+<section class="hero">
+  <h1>Democracy researcher and data-science practitioner</h1>
+  <p>Europe/Eurasia, democratic governance, and applied analytics.</p>
+</section>
+
+## Featured
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Latest Essay</h3>
+<p>25 Years Ago, Russia Had Its Own Kimmel Moment.</p>
+<p><a href="writing/index.html">Read essays →</a></p>
+</div>
+
+<div class="card">
+<h3>Featured Project</h3>
+<p>Political Determinants of Intergovernmental Transfers in Russia (2011–2013).</p>
+<p><a href="projects/thesis/index.html">View project →</a></p>
+</div>
+
+<div class="card">
+<h3>CV</h3>
+<p>Summary of research, publications, talks, and grants.</p>
+<p><a href="cv/index.html">Open CV →</a></p>
+</div>
+
+</div>

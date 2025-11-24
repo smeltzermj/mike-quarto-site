@@ -1,0 +1,12 @@
+---
+title: "Political Determinants of Intergovernmental Transfers in Russia"
+---
+
+**Summary.** Built a regional panel for 2011–2013 combining fiscal, electoral, protest, and demographic data to test whether non-economic factors influenced intergovernmental transfers. Found that protest frequency in a region was positively associated with increased federal transfers the following year, while prior electoral results and presidential visits were not significant.
+
+**Methods.** Data integration; OLS regression with controls; robustness checks. Planned replication in Python (`pandas`, `statsmodels`) as a public notebook.
+
+**Artifacts.**
+- Thesis PDF: [Download](MichaelSmeltzer-Thesis (1).pdf)
+
+**Next steps.** Add a reproducible notebook, one key figure, and a short technical note.

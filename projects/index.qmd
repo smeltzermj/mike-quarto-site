@@ -1,0 +1,11 @@
+---
+title: Projects
+---
+
+Brief, outcome-focused summaries of current and past work. Each project page includes problem, approach, and results, with links to code or papers where available.
+
+- **DIME Resilience Index** — measurement framework and indicators. *(stub)*  
+  <small><a href="dime/index.html">Open →</a></small>
+
+- **Political Determinants of Intergovernmental Transfers in Russia** — analysis of 2011–2013 regional data.  
+  <small><a href="thesis/index.html">Open →</a></small>

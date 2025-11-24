@@ -1,0 +1,8 @@
+/* Clean academic look */
+.navbar-brand { font-weight: 700; }
+.hero { padding: 3rem 0; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+.hero p { font-size: 1.1rem; color: #555; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(260px,1fr)); gap: 1rem; }
+.card { border: 1px solid #eee; border-radius: 12px; padding: 1rem; }
+figure img { border-radius: 8px; }

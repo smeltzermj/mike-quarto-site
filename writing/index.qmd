@@ -1,0 +1,10 @@
+---
+title: Writing
+listing:
+  contents: .
+  sort: "date desc"
+  type: default
+---
+
+A selection of essays, op-eds, and analysis. Create individual posts in this folder as `.qmd` files with front matter, for example:
+

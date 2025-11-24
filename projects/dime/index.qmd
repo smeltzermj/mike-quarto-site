@@ -1,0 +1,11 @@
+---
+title: "DIME Resilience Index (Work with Yuval Weber)"
+---
+
+**Status:** summary stub. We will add the public description and any permissible artifacts.
+
+**Problem.** Design a practical index to capture democratic resilience across countries and time.
+
+**Approach.** Literature scan for resilience constructs; indicator selection; normalization and weighting; sensitivity checks.
+
+**Output.** Conceptual framework, prototype indicator set, and scoring logic. Public code and data links will be added if shareable.

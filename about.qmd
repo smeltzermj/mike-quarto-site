@@ -1,0 +1,12 @@
+---
+title: About
+---
+
+I work at the intersection of comparative politics and applied data analysis. My focus areas include democratic backsliding, hybrid regimes, and governance across Europe/Eurasia. I translate complex research into policy-relevant insights for governments, civil society, and the media.
+
+### Selected highlights
+- Lead author and project manager for multi-country democracy assessments.
+- Publications in outlets such as Foreign Policy and Just Security.
+- Managed multimillion-dollar grants and expert networks across the region.
+
+For a full record, see the **[CV →](cv/index.qmd)** or **[Writing →](writing/index.qmd)**.

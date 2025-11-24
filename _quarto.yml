@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Mike Smeltzer"
+  site-url: https://smeltzermj.github.io/mike-quarto-site
+  description: "Democracy researcher and data-science practitioner. Europe/Eurasia, democratic governance, applied analytics."
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - text: Research
+        menu:
+          - href: research/index.qmd
+            text: Overview
+          - href: writing/index.qmd
+            text: Writing
+      - text: Projects
+        href: projects/index.qmd
+      - href: cv/index.qmd
+        text: CV
+      - href: talks.qmd
+        text: Invited Talks
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "© {year} Mike Smeltzer"
+    right:
+      - icon: github
+        href: https://github.com/smeltzermj/mike-quarto-site
+      - icon: linkedin
+        href: https://www.linkedin.com/in/mike-smeltzer/
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    code-copy: true
+    number-sections: false
+    link-external-newwindow: true
+    reference-location: margin

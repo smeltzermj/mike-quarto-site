@@ -1,0 +1,8 @@
+---
+title: CV
+---
+
+- **Full CV (PDF):** [Download](CV_Smeltzerv3.pdf)
+- **Resume (DOCX/PDF):** [Download](Smeltzer_Resume_2025_v8.pdf)
+
+Tip: when your CV file is in this folder, link to it here and the URL will stay stable.
